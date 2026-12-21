@@ -1,3 +1,7 @@
+![Render Distance Plus text](https://cdn.modrinth.com/data/cached_images/2291729bc82302aad8284b2c2755d9506174f1a3.png)
+
+
+
 Render Distance+ is a powerful Minecraft datapack that completely overhauls the default render distance by leveraging the power of Voxy and Chunky. This datapack 100% automates the Chunky chunk loading workflow, saving you a lot of continuous command inputs.
 
 - Fully **customizable** directly in-game
@@ -17,12 +21,14 @@ To get the absolute most out of Voxy's rendering engine, users normally need to 
 * **Full Dimension Support:** Works automatically across all vanilla dimensions (The Overworld, The Nether, and The End).
 * **In-Game Settings GUI:** No need to edit config files. Change your generation speed, maximum target distance, and toggle features directly via an intuitive in-game interactive chat GUI.
 
-# 📥How to Install Render Distance+
+# 📥How to Install Render Distance+ (as datapack)
 
 Before installing, ensure you have both the **Voxy** and **Chunky** mods installed in your modpack.
 1. Download the Render Distance+ datapack `.zip` file.
 2. When creating a new world in Minecraft, click on the **Datapacks** tab.
 3. Drag and drop the downloaded `.zip` file into the menu, move it to the selected column, and create your world.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/fhTaw5dwU5E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 <details>
 <summary>How to install this datapack on an existing world?</summary>
@@ -52,4 +58,4 @@ If the installation was successful, a custom text-based configuration GUI will i
 </details>
 
 # 🐛How to Report Issues
-Please go to https://github.com/Kletterstein92/Render-Distance-Plus/issues to report any bugs or other errors
+Please use the Issue Tracker or go to https://github.com/Kletterstein92/Render-Distance-Plus/issues to report any bugs or other errors
