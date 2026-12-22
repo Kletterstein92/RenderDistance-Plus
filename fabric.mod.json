@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "render_distance_plus",
+  "version": "1.2.0",
+  "name": "Render Distance+",
+  "description": "§3by §a§n§l Kletterstein ",
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "depends": {
+    "fabric-resource-loader-v0": "*",
+    "chunky": "*",
+    "voxy": "*"
+  },
+  "icon": "pack.png",
+  "contact": {
+    "homepage": "https://modrinth.com/datapack/render-distance-plus?version=26.3&loader=datapack",
+    "sources": "https://github.com/Kletterstein92/RenderDistance-Plus",
+    "issues": "https://github.com/Kletterstein92/RenderDistance-Plus/issues"
+  }
+}

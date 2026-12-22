@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "quilt_loader": {
+    "group": "com.modrinth",
+    "id": "render_distance_plus",
+    "version": "26.1",
+    "metadata": {
+      "name": "Render Distance+",
+      "description": "§3by §a§n§l Kletterstein ",
+      "icon": "pack.png",
+      "contact": {
+        "homepage": "https://modrinth.com/datapack/render-distance-plus?version=26.3&loader=datapack",
+        "issues": "https://github.com/Kletterstein92/RenderDistance-Plus/issues/issues"
+      }
+    },
+    "intermediate_mappings": "net.fabricmc:intermediary",
+    "depends": [
+      {
+        "id": "minecraft",
+        "versions": "[1.20.1,)"
+      }
+
+    ]
+  }
+}
